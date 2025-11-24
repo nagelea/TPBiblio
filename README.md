@@ -14,4 +14,5 @@ Click below to open RStudio with biblioshiny pre-installed:
 - biblioshiny
 - tidyverse helpers
 - DT, plotly
+- optional biblioshiny UI/visualization extras (install with `BIBLIOSHINY_EXTRAS=true` to enable)
 - `app.R` to launch biblioshiny
