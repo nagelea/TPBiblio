@@ -6,7 +6,8 @@ This repository runs **bibliometrix** and **biblioshiny** on Binder using RStudi
 
 Click below to open RStudio with biblioshiny pre-installed:
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/gaarbelaez/TPBiblio.git/main?urlpath=rstudio)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/nagelea/TPBiblio.git/main?urlpath=rstudio)
+
 
 ## Included
 - bibliometrix
